@@ -1,0 +1,370 @@
+.jd-page {
+    padding-top: 100px;
+    padding-bottom: 60px;
+}
+
+.jd-layout {
+    max-width: 800px;
+}
+
+.jd-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.jd-header .section-subtitle {
+    margin: 12px auto 0;
+}
+
+.jd-form {
+    padding: 36px;
+}
+
+.jd-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.jd-form .field label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.jd-textarea-wrapper {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.jd-textarea {
+    resize: vertical;
+    min-height: 250px;
+    line-height: 1.7;
+}
+
+.char-count {
+    position: absolute;
+    bottom: 12px;
+    right: 16px;
+    font-size: 0.72rem;
+    color: var(--text-muted);
+}
+
+.generate-btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 1.05rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.generate-btn.loading {
+    opacity: 0.8;
+    cursor: not-allowed;
+}
+
+.spinner {
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Tips */
+.jd-tips {
+    margin-top: 24px;
+    padding: 24px 28px;
+}
+
+.jd-tips h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.jd-tips ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.jd-tips li {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    padding-left: 16px;
+    position: relative;
+}
+
+.jd-tips li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+}
+
+.jd-tips li strong {
+    color: var(--text-primary);
+}
+
+/* Optional Extras Toggles */
+.jd-extras {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.extras-toggle {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px 20px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.extras-toggle:hover {
+    border-color: var(--border-active);
+    background: rgba(99, 102, 241, 0.04);
+}
+
+.extras-toggle input[type="checkbox"] {
+    display: none;
+}
+
+.extras-toggle input:checked+.toggle-track {
+    background: var(--accent);
+    border-color: var(--accent-light);
+}
+
+.extras-toggle input:checked+.toggle-track::after {
+    transform: translateX(18px);
+    background: white;
+}
+
+.extras-icon {
+    font-size: 1.3rem;
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+.extras-toggle input:checked~div .extras-title {
+    color: var(--accent-light);
+}
+
+.extras-title {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.extras-desc {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+/* Usage Badge */
+.usage-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    margin-top: 8px;
+    padding: 6px 16px;
+    background: rgba(99, 102, 241, 0.1);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    border-radius: 50px;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+.usage-badge span {
+    font-weight: 700;
+    color: var(--accent-light);
+}
+
+.usage-badge .usage-zero {
+    color: #ef4444;
+}
+
+/* Paywall Overlay */
+.paywall-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+}
+
+.paywall-modal {
+    position: relative;
+    max-width: 600px;
+    width: 90%;
+    padding: 36px;
+    text-align: center;
+}
+
+.paywall-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.paywall-close:hover {
+    color: var(--text-primary);
+}
+
+.paywall-header {
+    margin-bottom: 28px;
+}
+
+.paywall-icon {
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 12px;
+}
+
+.paywall-header h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.paywall-header p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* Plan Cards */
+.paywall-plans {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.plan-card {
+    position: relative;
+    padding: 24px 20px;
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--border-color);
+    background: rgba(255, 255, 255, 0.02);
+    text-align: left;
+    transition: border-color 0.2s;
+}
+
+.plan-card:hover {
+    border-color: var(--border-active);
+}
+
+.plan-popular {
+    border-color: var(--accent);
+    background: rgba(99, 102, 241, 0.06);
+}
+
+.plan-badge {
+    position: absolute;
+    top: -10px;
+    right: 16px;
+    padding: 2px 10px;
+    background: var(--accent);
+    color: white;
+    font-size: 0.68rem;
+    font-weight: 700;
+    border-radius: 50px;
+    text-transform: uppercase;
+}
+
+.plan-card h3 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.plan-price {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--accent-light);
+    margin-bottom: 12px;
+}
+
+.plan-features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.plan-features li {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 0;
+}
+
+.plan-features li svg {
+    color: var(--success);
+    flex-shrink: 0;
+}
+
+.plan-btn {
+    width: 100%;
+    font-size: 0.82rem;
+    padding: 10px;
+}
+
+.plan-btn-secondary {
+    background: rgba(99, 102, 241, 0.15);
+    color: var(--accent-light);
+}
+
+.plan-btn-secondary:hover {
+    background: rgba(99, 102, 241, 0.25);
+}
+
+@media (max-width: 768px) {
+    .jd-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .jd-form {
+        padding: 24px;
+    }
+
+    .paywall-plans {
+        grid-template-columns: 1fr;
+    }
+}

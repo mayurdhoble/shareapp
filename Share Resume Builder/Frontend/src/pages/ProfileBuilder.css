@@ -1,0 +1,332 @@
+.profile-page {
+    padding-top: 100px;
+    padding-bottom: 60px;
+}
+
+.profile-layout {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+/* Stepper */
+.stepper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 180px;
+    position: sticky;
+    top: 100px;
+}
+
+.stepper-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    border-radius: var(--radius-md);
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+    text-align: left;
+}
+
+.stepper-item:hover {
+    color: var(--text-secondary);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.stepper-item.active {
+    color: var(--accent-light);
+    background: rgba(99, 102, 241, 0.08);
+    border-color: rgba(99, 102, 241, 0.2);
+}
+
+.stepper-item.done {
+    color: var(--success);
+}
+
+.stepper-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+/* Form Area */
+.form-area {
+    flex: 1;
+    padding: 36px;
+    min-height: 500px;
+}
+
+.form-step h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.form-desc {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+    margin-bottom: 28px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.mt-24 {
+    margin-top: 24px;
+}
+
+
+
+
+.field label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.field.full-width {
+    grid-column: 1 / -1;
+}
+
+.textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.link-icon {
+    font-size: 1rem;
+}
+
+.link-icon.linkedin {
+    color: #0a66c2;
+}
+
+.link-icon.github {
+    color: #aaa;
+}
+
+/* Entry cards (edu/exp) */
+.entry-card {
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    margin-bottom: 16px;
+}
+
+.entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.entry-num {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.remove-btn {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    background: none;
+    color: var(--error);
+    font-size: 0.8rem;
+    font-weight: 500;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+.remove-btn:hover {
+    opacity: 1;
+}
+
+.add-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background: rgba(99, 102, 241, 0.08);
+    border: 1px dashed rgba(99, 102, 241, 0.3);
+    border-radius: var(--radius-md);
+    color: var(--accent-light);
+    font-size: 0.88rem;
+    font-weight: 600;
+    width: 100%;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.add-btn:hover {
+    background: rgba(99, 102, 241, 0.12);
+    border-color: var(--accent);
+}
+
+/* Skills */
+.skills-preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.skill-tag {
+    padding: 6px 14px;
+    background: rgba(99, 102, 241, 0.1);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    border-radius: 50px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--accent-light);
+}
+
+/* Review */
+.review-section {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.review-section:last-child {
+    border-bottom: none;
+}
+
+.review-section h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent-light);
+    margin-bottom: 12px;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.review-entry {
+    padding: 10px 0;
+    font-size: 0.88rem;
+}
+
+.review-entry strong {
+    color: var(--text-primary);
+}
+
+.review-date {
+    display: block;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    margin-top: 2px;
+}
+
+.review-desc {
+    color: var(--text-secondary);
+    font-size: 0.82rem;
+    margin-top: 4px;
+    line-height: 1.5;
+}
+
+/* Form Nav */
+.form-nav {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-color);
+}
+
+.form-nav button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-nav-right {
+    margin-left: auto;
+}
+
+/* Present Toggle */
+.present-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    margin-top: 8px;
+    cursor: pointer;
+    text-transform: none !important;
+    font-size: 0.82rem !important;
+    font-weight: 500 !important;
+    color: var(--text-secondary) !important;
+    letter-spacing: 0 !important;
+}
+
+.present-toggle input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--accent);
+    cursor: pointer;
+}
+
+.present-toggle input[type="checkbox"]:checked+span {
+    color: var(--accent-light);
+}
+
+.input-field:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* Review tech info */
+.review-tech {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+    .profile-layout {
+        flex-direction: column;
+    }
+
+    .stepper {
+        flex-direction: row;
+        overflow-x: auto;
+        position: static;
+        min-width: unset;
+    }
+
+    .stepper-label {
+        display: none;
+    }
+
+    .stepper-item {
+        padding: 12px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .review-grid {
+        grid-template-columns: 1fr;
+    }
+}
